@@ -25,7 +25,6 @@
   "resources":[
     {"id":{"name":"balao","path":"objects/balao/balao.yy",},},
     {"id":{"name":"Obj_dialogo","path":"objects/Obj_dialogo/Obj_dialogo.yy",},},
-    {"id":{"name":"obj_fundo2","path":"objects/obj_fundo2/obj_fundo2.yy",},},
     {"id":{"name":"obj_par_npc","path":"objects/obj_par_npc/obj_par_npc.yy",},},
     {"id":{"name":"oBusao","path":"objects/oBusao/oBusao.yy",},},
     {"id":{"name":"oCachorro","path":"objects/oCachorro/oCachorro.yy",},},
